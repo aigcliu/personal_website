@@ -1,6 +1,10 @@
 {
   "news": [
     {
+      "date": "Nov 2026",
+      "textHtml": "We open-sourced <a href=\"https://huggingface.co/baidu/ERNIE-5.5-Flash-Base\" target=\"_blank\" rel=\"noopener noreferrer\">ERNIE-5.5-Flash-Base</a>, a 280B MoE model with just 14B active parameters, pre-trained on 33.5T tokens. It delivers strong performance across reasoning, coding, and long-context benchmarks, with support for up to 1M context."
+    },
+    {
       "date": "Jul 2026",
       "textHtml": "Our three works, <a href=\"https://arxiv.org/abs/2608.10684\" target=\"_blank\" rel=\"noopener noreferrer\">RISTER</a>, <a href=\"https://arxiv.org/abs/2603.04205\" target=\"_blank\" rel=\"noopener noreferrer\">Real5-OmniDocBench</a>, and <a href=\"https://arxiv.org/abs/2606.23344\" target=\"_blank\" rel=\"noopener noreferrer\">RT-DocLayout</a>, have been accepted by ECCV 2026!"
     },

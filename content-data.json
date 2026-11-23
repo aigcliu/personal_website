@@ -476,6 +476,20 @@
       "expanded": true,
       "items": [
         {
+          "number": "[J9]",
+          "url": "https://www.computer.org/csdl/journal/tg/5555/01/11806897/2lzBJbHFkJ2",
+          "title": "OmniMorpher: Zero-Inversion and Zero-Tuning 3D Morphing via Rectified-Flow Interpolation",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics 2026",
+          "authorsHtml": "Shaoxu Li, <strong>Yi Liu</strong>, Ye Pan"
+        },
+        {
+          "number": "[J8]",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11720150",
+          "title": "Partition, Refine, and Detect: Preserving Novel Category Capacity in Open-Vocabulary Object Detection",
+          "venue": "IEEE Transactions on Multimedia 2026",
+          "authorsHtml": "Wei Zhang, Zhu Teng, Zhixiang Chi, Junnan Zou, <strong>Yi Liu</strong>, Jianping Fan"
+        },
+        {
           "number": "[J7]",
           "url": "https://ieeexplore.ieee.org/document/10742428/",
           "title": "DSDC-GCN: Decoupled Static-Dynamic Co-Occurrence Graph Convolutional Networks for Skeleton-Based Action Recognition",

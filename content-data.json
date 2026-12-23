@@ -1,6 +1,10 @@
 {
   "news": [
     {
+      "date": "Dec 2026",
+      "textHtml": "Our two works, <a href=\"https://arxiv.org/abs/2612.11154\" target=\"_blank\" rel=\"noopener noreferrer\">SAGE</a> and <a href=\"https://arxiv.org/abs/2612.33950\" target=\"_blank\" rel=\"noopener noreferrer\">BlackHoleMerge</a>, have been accepted by AAAI 2027! SAGE enables scalable tool-integrated visual reasoning through skill-routed agentic delegation, while BlackHoleMerge compresses visual tokens adaptively for efficient document parsing."
+    },
+    {
       "date": "Nov 2026",
       "textHtml": "We open-sourced <a href=\"https://huggingface.co/baidu/ERNIE-5.5-Flash-Base\" target=\"_blank\" rel=\"noopener noreferrer\">ERNIE-5.5-Flash-Base</a>, a 280B MoE model with just 14B active parameters, pre-trained on 33.5T tokens. It delivers strong performance across reasoning, coding, and long-context benchmarks, with support for up to 1M context."
     },
@@ -132,6 +136,13 @@
       "id": "arxiv-papers",
       "name": "arXiv Papers",
       "items": [
+        {
+          "number": "[A22]",
+          "url": "https://arxiv.org/abs/2612.03383",
+          "title": "D<sup>2</sup>RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+          "venue": "2026",
+          "authorsHtml": "Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao, Changda Zhou, Xueqing Wang, Ting Sun, <strong>Yi Liu</strong>, Pinxuan Chen, Zhixian Li, Zhineng Chen"
+        },
         {
           "number": "[A21]",
           "url": "https://arxiv.org/abs/2606.13108",
@@ -286,6 +297,20 @@
       "name": "Conference Papers",
       "expanded": true,
       "items": [
+        {
+          "number": "[C28]",
+          "url": "https://arxiv.org/abs/2612.11154",
+          "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+          "venue": "AAAI 2027",
+          "authorsHtml": "Yuji Wang, Jilin Yu, Xiaoyu Wang, Tianrui Zhu, Jiajun Dong, Teng Hu, <strong>Yi Liu</strong>, Dianhai Yu, Yansong Tang"
+        },
+        {
+          "number": "[C27]",
+          "url": "https://arxiv.org/abs/2612.33950",
+          "title": "BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs",
+          "venue": "AAAI 2027",
+          "authorsHtml": "Mengyu Wu, Cheng Cui, Ting Sun, Suyin Liang, <strong>Yi Liu</strong>"
+        },
         {
           "number": "[C26]",
           "url": "https://arxiv.org/abs/2608.10684",

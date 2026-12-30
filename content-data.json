@@ -2,6 +2,10 @@
   "news": [
     {
       "date": "Dec 2026",
+      "textHtml": "Our two works, <a href=\"https://arxiv.org/abs/2612.45860\" target=\"_blank\" rel=\"noopener noreferrer\">SNAS</a> and <a href=\"https://arxiv.org/abs/2612.45342\" target=\"_blank\" rel=\"noopener noreferrer\">RoPE-Filter</a>, have been accepted by ICLR 2027! Both select long-context data with strong long-range dependencies, and have been adopted in the long-context modeling for ERNIE-5.5-Flash pretraining."
+    },
+    {
+      "date": "Dec 2026",
       "textHtml": "Our two works, <a href=\"https://arxiv.org/abs/2612.11154\" target=\"_blank\" rel=\"noopener noreferrer\">SAGE</a> and <a href=\"https://arxiv.org/abs/2612.33950\" target=\"_blank\" rel=\"noopener noreferrer\">BlackHoleMerge</a>, have been accepted by AAAI 2027! SAGE enables scalable tool-integrated visual reasoning through skill-routed agentic delegation, while BlackHoleMerge compresses visual tokens adaptively for efficient document parsing."
     },
     {
@@ -297,6 +301,20 @@
       "name": "Conference Papers",
       "expanded": true,
       "items": [
+        {
+          "number": "[C30]",
+          "url": "https://arxiv.org/abs/2612.45342",
+          "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+          "venue": "ICLR 2027",
+          "authorsHtml": "Suyu Zhang, Pengtao Ma, Jinlin Yu, Junhao Feng, Yakun Hu, Wanru Zhang, Runlong Li, <strong>Yi Liu</strong>, Weichong Yin, Dianhai Yu"
+        },
+        {
+          "number": "[C29]",
+          "url": "https://arxiv.org/abs/2612.45860",
+          "title": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
+          "venue": "ICLR 2027",
+          "authorsHtml": "Junhao Feng, Pengtao Ma, Suyu Zhang, Jinlin Yu, Yakun Hu, Wanru Zhang, Runlong Li, <strong>Yi Liu</strong>, Weichong Yin, Dianhai Yu"
+        },
         {
           "number": "[C28]",
           "url": "https://arxiv.org/abs/2612.11154",
